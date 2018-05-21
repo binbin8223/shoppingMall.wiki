@@ -1,7 +1,7 @@
 ## 项目介绍
-   * 功能点
+   功能点
      模拟商城，完整的购物流程、后端运营平台对前端业务的支撑，和对项目的运维，有各项的监控指标和运维指标。
-   * 技术点
+   技术点
      核心技术为springcloud+vue两个全家桶实现。
      核心框架：springcloud Edgware全家桶
      安全框架：Spring Security Spring Cloud Oauth2
